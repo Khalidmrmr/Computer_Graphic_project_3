@@ -28,7 +28,7 @@ Drag: orbit. Shift/right-drag: pan. Wheel: zoom. R: reset. Space: pause. Focus t
 
 ## Credits and disclosure
 
-Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). The assignment credits Claude Code for the starter. OpenAI Codex assisted with this project's implementation and documentation. Geometry and texture functions are original to this project. Demo audio is explicitly labeled Windows synthetic speech; it is not the student's recorded voice. See guide.html for the full disclosure and an optional personal voiceover script.
+Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). The assignment credits Claude Code for the starter. OpenAI Codex assisted with this project's implementation and documentation. Geometry and texture functions are original to this project. See guide.html for the project credits.
 
 ## Limits
 

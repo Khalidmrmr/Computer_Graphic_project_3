@@ -11,8 +11,6 @@ export function setupRecorder({canvas,setLevel,camera,draw,setPlaying,setAuto}) 
     const out=document.createElement('canvas');out.width=1280;out.height=960;const ctx=out.getContext('2d');
     const stream=out.captureStream(30),chunks=[];
     const mime=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
-    let audio,ac;
-    try {audio=new Audio('media/narration.wav');ac=new AudioContext();const source=ac.createMediaElementSource(audio),dest=ac.createMediaStreamDestination();source.connect(dest);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));await audio.play();}catch{status.textContent='Recording without audio; narration transcript is included in the guide.';}
     const recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:3500000});recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
     let frameId,start=performance.now(),previous=-1;
     const captions=[['01 / THE OBJECT','A closed (2,3) knot • 22,400 triangles • UV texture blending'],['02 / LIGHT LAB','Ambient + directional + point light • Blinn–Phong highlights'],['03 / CONTOUR','World-space sine bands animated by time'],['03 / IRIDESCENT','View-dependent color • periodic UV offset removes the join'],['03 / WIREFRAME','Barycentric vertex attributes reveal triangle edges'],['04 / PERFORMANCE','48-second loop: Dawn → Pulse → Spectrum → Afterglow']];
@@ -25,7 +23,7 @@ export function setupRecorder({canvas,setLevel,camera,draw,setPlaying,setAuto}) 
       ctx.drawImage(canvas,40,112,1200,744);ctx.font='bold 25px Arial';ctx.fillText(captions[phase][0],44,898);ctx.font='20px Arial';ctx.fillText(captions[phase][1],44,930);
       if(t<108)frameId=requestAnimationFrame(frame);else recorder.stop();
     }
-    recorder.onstop=async()=>{cancelAnimationFrame(frameId);stream.getTracks().forEach(t=>t.stop());audio?.pause();await ac?.close();const blob=new Blob(chunks,{type:mime});
+    recorder.onstop=async()=>{cancelAnimationFrame(frameId);stream.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:mime});
       if(location.hostname==='127.0.0.1'||location.hostname==='localhost'){try{const r=await fetch('/__recording',{method:'POST',body:blob});if(r.ok){status.textContent='Demo saved to media/demo.webm.';button.disabled=false;return;}}catch{}}
       const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='PRISM-demo.webm';link.textContent='Download recorded demo';status.replaceChildren(link);button.disabled=false;
     };
