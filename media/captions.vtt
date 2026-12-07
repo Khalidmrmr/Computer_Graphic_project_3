@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00.000 --> 00:12.000
+PRISM — Rehman Khalid's Computer Graphics Project 3.
+Synthetic narration. A closed knot with 22,400 triangles and blended textures.
+
+00:12.000 --> 00:24.000
+The light lab combines ambient, directional, and point illumination.
+Blinn–Phong shininess controls highlight width.
+
+00:24.000 --> 00:36.000
+Contour bands use world position and time.
+Separate fragment programs are compiled at startup.
+
+00:36.000 --> 00:48.000
+Iridescence depends on viewing angle.
+A periodic UV offset removes the color seam around the closed knot.
+
+00:48.000 --> 01:00.000
+Barycentric attributes reveal triangle edges.
+Screen-space derivatives soften the lines.
+
+01:00.000 --> 01:48.000
+A 48-second performance combines Dawn, Pulse, Spectrum, and Afterglow.
+The project extends the BLINK starter. Future ideas: shadows and music synchronization.
