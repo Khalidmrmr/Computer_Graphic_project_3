@@ -2,7 +2,7 @@
 
 Rehman Khalid · Computer Graphics Project 3
 
-[Launch the application](https://khalidmrmr.github.io/Computer_Graphic_project_3/) · [Illustrated documentation and demo](https://khalidmrmr.github.io/Computer_Graphic_project_3/guide.html)
+[Launch the application](https://khalidmrmr.github.io/Computer_Graphic_project_3/)
 
 ## Run locally
 
@@ -19,7 +19,6 @@ The instructor-provided BLINK starter supplies unchanged helpers.js, obj-loader.
 - shaders/{lit,contour,iridescent,wire}.frag: separately compiled programs
 - tools/generate-knot.cjs: reproducible original model generator (node tools/generate-knot.cjs)
 - models/knot.obj: 22,400 triangles; a closed (2,3) knot
-- guide.html: design sketch, screenshots, graphics explanation, demo, credits, and future work
 
 ## Controls
 
@@ -27,7 +26,7 @@ Drag: orbit. Shift/right-drag: pan. Wheel: zoom. R: reset. Space: pause. Focus t
 
 ## Credits
 
-Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). Geometry and texture functions are original to this project. See guide.html for the project credits.
+Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). Geometry and texture functions are original to this project.
 
 ## Limits
 
