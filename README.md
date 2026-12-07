@@ -26,9 +26,9 @@ The instructor-provided BLINK starter supplies unchanged helpers.js, obj-loader.
 
 Drag: orbit. Shift/right-drag: pan. Wheel: zoom. R: reset. Space: pause. Focus the canvas for arrow-key orbit and +/- zoom. Four tabs expose surface, lighting, experimental shaders, and a 48-second performance. Reduced-motion preference disables autoplay.
 
-## Credits and disclosure
+## Credits
 
-Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). The assignment credits Claude Code for the starter. OpenAI Codex assisted with this project's implementation and documentation. Geometry and texture functions are original to this project. See guide.html for the project credits.
+Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). Geometry and texture functions are original to this project. See guide.html for the project credits.
 
 ## Limits
 
