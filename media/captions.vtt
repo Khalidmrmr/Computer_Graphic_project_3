@@ -1,25 +1,68 @@
 WEBVTT
 
-00:00.000 --> 00:12.000
-PRISM — Rehman Khalid's Computer Graphics Project 3.
-Synthetic narration. A closed knot with 22,400 triangles and blended textures.
+00:00:00.000 --> 00:00:03.004
+This is PRISM, Rehman Khalid's Computer Graphics Project Three.
 
-00:12.000 --> 00:24.000
-The light lab combines ambient, directional, and point illumination.
-Blinn–Phong shininess controls highlight width.
+00:00:03.004 --> 00:00:08.012
+This synthetic narration introduces a closed knot built from twenty two thousand four hundred triangles.
 
-00:24.000 --> 00:36.000
-Contour bands use world position and time.
-Separate fragment programs are compiled at startup.
+00:00:08.012 --> 00:00:10.636
+Two original textures blend across its UV coordinates.
 
-00:36.000 --> 00:48.000
+00:00:12.000 --> 00:00:14.904
+The light lab combines ambient, directional, and point lighting.
+
+00:00:14.904 --> 00:00:18.080
+Blinn Phong diffuse and specular terms respond to the surface normal.
+
+00:00:18.080 --> 00:00:21.575
+Moving the point light shifts the highlights; shininess changes their width.
+
+00:00:24.000 --> 00:00:27.755
+Beyond Real switches between separate fragment shader programs compiled at startup.
+
+00:00:27.755 --> 00:00:32.233
+This contour effect uses world position and time to animate colored sine bands across the surface.
+
+00:00:36.000 --> 00:00:37.728
 Iridescence depends on viewing angle.
-A periodic UV offset removes the color seam around the closed knot.
 
-00:48.000 --> 01:00.000
-Barycentric attributes reveal triangle edges.
-Screen-space derivatives soften the lines.
+00:00:37.728 --> 00:00:42.072
+Its UV offset is periodic, so the beginning and end of the closed knot share the same color.
 
-01:00.000 --> 01:48.000
-A 48-second performance combines Dawn, Pulse, Spectrum, and Afterglow.
-The project extends the BLINK starter. Future ideas: shadows and music synchronization.
+00:00:42.072 --> 00:00:45.155
+Orbiting the camera changes the palette without opening the knot.
+
+00:00:48.000 --> 00:00:51.266
+The wire effect adds a barycentric attribute at each triangle corner.
+
+00:00:51.266 --> 00:00:54.155
+Interpolated coordinates approach zero along triangle edges.
+
+00:00:54.155 --> 00:00:58.227
+Screen space derivatives smooth those edges, exposing the mesh beneath the sculpture.
+
+00:01:00.000 --> 00:01:02.549
+The final level is a forty eight second performance.
+
+00:01:02.549 --> 00:01:05.784
+Dawn, Pulse, Spectrum, and Afterglow each run for twelve seconds.
+
+00:01:05.784 --> 00:01:09.216
+Light position, color, and texture blending evolve with elapsed time.
+
+00:01:09.216 --> 00:01:12.550
+The pointer can steer the light, and the performance can be paused.
+
+00:01:12.550 --> 00:01:19.217
+This project extends the supplied BLINK starter: its OBJ loader, WebGL helpers, orbit camera, and gl matrix math library remain in use.
+
+00:01:19.217 --> 00:01:23.727
+The added code provides the knot, lighting, textures, shader experiments, and choreography.
+
+00:01:23.727 --> 00:01:29.071
+The portfolio includes screenshots, design notes, source links, and an explanation of the graphics pipeline.
+
+00:01:29.071 --> 00:01:32.454
+Possible extensions include shadows and music synchronized lighting.
+
