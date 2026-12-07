@@ -1,6 +1,5 @@
 // PRISM extends the supplied BLINK starter's loading, buffers, camera, and render structure.
 import {parseOBJ} from './obj-loader.js';
-import {setupRecorder} from './recorder.js';
 import {loadText,showError,getWebGL2Context,resizeCanvasToDisplaySize,createProgram,getUniforms,createAttributeBuffer,createIndexBuffer,createTexture,OrbitCamera} from './helpers.js';
 const {mat3,mat4}=glMatrix;
 const $=id=>document.getElementById(id),canvas=$('scene');
@@ -55,7 +54,6 @@ canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimatio
 document.querySelectorAll('label input,label select').forEach(input=>input.closest('label').htmlFor=input.id);
 document.querySelectorAll('button,input,select').forEach(control=>control.disabled=false);$('loading').hidden=true;
 setLevel(0);updateRotation();resume();
-setupRecorder({canvas,setLevel,camera,draw,setPlaying:value=>{playing=value;updatePlay();},setAuto:value=>{auto=value;updateRotation();}});
 
 }
 main().catch(error=>{$('loading').hidden=true;showError(error);});

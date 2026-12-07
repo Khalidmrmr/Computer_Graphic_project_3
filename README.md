@@ -19,7 +19,6 @@ The instructor-provided BLINK starter supplies unchanged helpers.js, obj-loader.
 - shaders/{lit,contour,iridescent,wire}.frag: separately compiled programs
 - tools/generate-knot.cjs: reproducible original model generator (node tools/generate-knot.cjs)
 - models/knot.obj: 22,400 triangles; a closed (2,3) knot
-- recorder.js: optional real-canvas tour recorder with feature detection
 - guide.html: design sketch, screenshots, graphics explanation, demo, credits, and future work
 
 ## Controls
@@ -32,4 +31,4 @@ Instructor BLINK starter and bundled gl-matrix 3.4.3 (MIT notice retained). Geom
 
 ## Limits
 
-No cast shadows, music synchronization, or physically based rendering. WebGL2 is required. The local recording POST endpoint exists only in server.cjs, bound to loopback; GitHub Pages serves static files.
+No cast shadows, music synchronization, or physically based rendering. WebGL2 is required.
