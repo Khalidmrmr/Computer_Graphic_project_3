@@ -53,9 +53,10 @@ if('oncontentvisibilityautostatechange' in stage){stage.style.contentVisibility=
 else new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)resume();},{rootMargin:'200px'}).observe(canvas);
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimationFrame(raf);$('error').hidden=false;$('error').textContent='The graphics context was interrupted. Reload this page to restore the sculpture.';});
 document.querySelectorAll('label input,label select').forEach(input=>input.closest('label').htmlFor=input.id);
+document.querySelectorAll('button,input,select').forEach(control=>control.disabled=false);$('loading').hidden=true;
 setLevel(0);updateRotation();resume();
 setupRecorder({canvas,setLevel,camera,draw,setPlaying:value=>{playing=value;updatePlay();},setAuto:value=>{auto=value;updateRotation();}});
 
 }
-main().catch(showError);
+main().catch(error=>{$('loading').hidden=true;showError(error);});
 
